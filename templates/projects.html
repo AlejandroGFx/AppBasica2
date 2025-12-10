@@ -1,0 +1,7 @@
+{% extends 'layout/base.html' %}
+{% block content %}
+<h1>Projects</h1>
+{% for project in projects %}
+<p><a href="{% url 'project details' project.id%}">{{project}}</a></p>
+{% endfor %}
+{% endblock %}

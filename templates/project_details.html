@@ -1,0 +1,16 @@
+{% extends 'layout/base.html' %}
+
+
+{% block content %}
+<h1>{{project}}</h1>
+<h2>Tasks:</h2>
+{% for task in tasks %}
+<ul>
+    <li>
+        {{task.name}}
+    </li>
+</ul>   
+<p>Descripcion: {{task.description}}</p>
+
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,30 @@
+<ul>
+    <li>
+        <a href="{% url 'index' %}">Index</a>
+    </li>   
+    {% if user.is_authenticated %}
+        <li>
+            <a href="{% url 'projects' %}">Projects</a>
+        </li>
+        <li>
+            <a href="{% url 'create project' %}">Create a New Project</a>
+        </li>    
+        <li>
+            <a href="{% url 'create task' %}">Create a New Task</a>
+        </li>         
+        <li>
+            <a href="{% url 'signout' %}">Log Out</a>
+        </li>   
+    {% else %}
+        <li>
+            <a href="{% url 'signup' %}">SignUp</a>
+        </li>        
+        <li>
+            <a href="{% url 'signin' %}">LogIn</a>
+        </li>
+    {% endif %}
+</ul>
+
+
+{% block content %}
+{% endblock %}
